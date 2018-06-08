@@ -1,8 +1,18 @@
 ## Install Blender and Python modules
 
+### Windows
+First, install Blender for your operating system by downloading the appropriate binary from the website: https://www.blender.org/download/
 
+---
+### OS X
+First, install Blender using HomeBrew:
+```
+brew tap homebrew/science && brew install python numpy scipy
+```
+
+---
 ### Linux
-First install Blender:
+- First install Blender:
 ```
 sudo apt-get install blender
 ```
@@ -15,8 +25,11 @@ Now we'll copy the installed Numpy and Scipy modules from the system's Python di
 ```
 cp /home/lab/
 ```
-
-### Blender User Preferences
-The first time we run Blender we'll want to initialize some basic settings. 
+---
+## Blender User Preferences
+The first time we run Blender we'll want to initialize some basic settings. Click on 'File' > 'User Preferences' to open the user preferences panel. Click on the tabs at the top to navigate different settings as follows:
+- 'Interface' tab: here you can adjust the scaling of the display to suit your monitor resolution
+- 'Input' tab: if you're using an Apple Magic Mouse then it's useful to check the 'Emulate 3 Button Mouse' option
+- 'System' tab: here we select the 'Cycles Compute Device' i.e. which processor(s) will perform raytracing calculations for rendering using the Cycles engine. If your graphics cards support CUDA then this option should appear here and you should be able to select one or more of your GPUs. Otherwise, you may need to update your graphics drivers.
 
 
