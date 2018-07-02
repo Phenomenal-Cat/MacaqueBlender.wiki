@@ -32,9 +32,5 @@ The first time we run Blender we'll want to initialize some basic settings. Clic
 - 'Input' tab: if you're using an Apple Magic Mouse then it's useful to check the 'Emulate 3 Button Mouse' option
 - 'System' tab: here we select the 'Cycles Compute Device' i.e. which processor(s) will perform raytracing calculations for rendering using the Cycles engine. If your graphics cards support CUDA then this option should appear here and you should be able to select one or more of your GPUs. Otherwise, you may need to update your graphics drivers.
 
----
-## Initializing the viewing geometry
-
-The macaque avatar is modeled based on the CT scan of a real Rhesus macaque, and is therefore to real-world scale (the Blend file is set to use metric units by default). In order for the avatar and other objects to appear geometrically correct when displayed to a subject, you will need to update [InitBlendScene.py](https://github.com/MonkeyGone2Heaven/MacaqueBlender/blob/master/InitBlendScene.py) to reflect the geometry of your display setup.
 
 
