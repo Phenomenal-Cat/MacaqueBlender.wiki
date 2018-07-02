@@ -7,7 +7,7 @@ Open the Blender file 'MacaqueAvatar.blend'. This blender scene initially contai
 import InitBlendScene
 InitBlendScene(SetupGeometry, StereoFormat, ViewingDistance)
 ```
-
+---
 ### Adding lights
 Use the function [`GenerateLightArray.py`](https://github.com/MonkeyGone2Heaven/MacaqueBlender/blob/master/GenerateLightArray.py) to add one or more light sources to the scene. This function takes two input arguments:
 * **LampType**: a capitalized string specifying the Blender light type. The options are: 'POINT', 'SUN', 'SPOT', 'HEMI'.
@@ -30,9 +30,9 @@ LampNoElAngles      = 3                     # Default number of elevation angles
 LampArrayRadius     = 1.5                   # Radius of array of lamps
 LampCircleHeight    = 1                     # Lamp height (meters) for circular lamp arrangement
 ```
-
+---
 ### Adding target objects
-Use the function [`AddTargetObjects.py`](https://github.com/MonkeyGone2Heaven/MacaqueBlender/blob/master/AddTargetObjects.py) to add a number of spherical objects to the scene 
+Use the function [`AddTargetObjects.py`](https://github.com/MonkeyGone2Heaven/MacaqueBlender/blob/master/AddTargetObjects.py) to add a number of objects to the scene. 
 
 ---
 ## Animating the avatar
