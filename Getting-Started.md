@@ -24,8 +24,8 @@ sudo -H python3.6 -m pip install numpy scipy
 ```
 Now we'll copy the installed Numpy and Scipy modules from the system's Python directory to Blender's Python directory:
 ```
-sudo cp -r /usr/lib/python3/dist-packages/numpy /usr/share/blender/2.79/scripts/modules
-sudo cp -r /usr/lib/python3/dist-packages/scipy /usr/share/blender/2.79/scripts/modules
+sudo cp -r /usr/local/lib/python3.6/dist-packages/numpy /usr/share/blender/2.79/scripts/modules
+sudo cp -r /usr/local/lib/python3.6/dist-packages/scipy /usr/share/blender/2.79/scripts/modules
 
 ```
 ---
