@@ -19,8 +19,8 @@ sudo apt-get install blender
 Blender ships with its own Python version. We therefore need to add any Python modules we want to use to Blender's Python directory. First, we will install pip (the alternative Python package installer) and then use it to install [Numpy](http://www.numpy.org/) and [Scipy](https://scipy.org/) modules to the system Python directory:
 ```
 sudo apt-get install python3.6
-sudo apt-get -pip
-sudo pip install numpy scipy
+sudo python3.6 get-pip.py
+sudo -H python3.6 -m pip install numpy scipy
 ```
 Now we'll copy the installed Numpy and Scipy modules from the system's Python directory to Blender's Python directory:
 ```
