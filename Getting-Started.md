@@ -36,5 +36,10 @@ The first time we run Blender we'll want to initialize some basic settings. Clic
 - 'Input' tab: if you're using an Apple Magic Mouse then it's useful to check the 'Emulate 3 Button Mouse' option
 - 'System' tab: here we select the 'Cycles Compute Device' i.e. which processor(s) will perform raytracing calculations for rendering using the Cycles engine. If your graphics cards support CUDA then this option should appear here and you should be able to select one or more of your GPUs. Otherwise, you may need to update your graphics drivers.
 
+---
+## Useful Blender Add-ons
+There are several add-ons for Blender that can make your work flow much easier. 
+* [ScriptRunner](http://goodspiritgraphics.com/software/products/script-runner-addon/) from Good Spirit Graphics allows Blender to run Python scripts without opening them in Blender's text editor window. This means that you can edit scripts in your preferred external Python IDE instead.
+* [Remote debugger](https://github.com/sybrenstuvel/random-blender-addons/blob/master/remote_debugger.py) from Github user Sybren Stüvel allows PyCharm IDE (pro version) to communicate directly with Blender for debugging. Installation instructions are provided [here](https://code.blender.org/2015/10/debugging-python-code-with-pycharm/).
 
 
