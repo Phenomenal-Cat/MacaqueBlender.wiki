@@ -35,7 +35,8 @@ The first time we run Blender we'll want to initialize some basic settings. Clic
 - 'Interface' tab: here you can adjust the scaling of the display to suit your monitor resolution
 - 'Input' tab: if you're using an Apple Magic Mouse then it's useful to check the 'Emulate 3 Button Mouse' option
 - 'System' tab: here we select the 'Cycles Compute Device' i.e. which processor(s) will perform raytracing calculations for rendering using the Cycles engine. If your graphics cards support CUDA then this option should appear here and you should be able to select one or more of your GPUs. Otherwise, you may need to update your graphics drivers.
-
+- If your NVidia drivers are up to date but you still don't see your GPU listed under 'Cycles Compute Device', then try installing the CUDA toolkit via the terminal as follows:
+`sudo apt install nvidia-cuda-toolkit`
 ---
 ## Useful Blender Add-ons
 There are several add-ons for Blender that can make your work flow much easier. 
