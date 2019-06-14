@@ -16,7 +16,8 @@ This render will run using whatever parameters have been saved in the .blend fil
 blender -b MyBlendFile.blend -P /path/to/script.py -a
 ```
 It is advisable to have the .blend file set to not overwrite existing renders and to create empty placeholder files while rendering each frame. This way, if you need to resubmit a partially completed render job, Blender will only render the frames that have not already been completed.
-<br><img src="https://user-images.githubusercontent.com/7523776/59511810-402d0e80-8e85-11e9-8b4a-d8060e2db01a.png" alt="Blender output panel" width=500>
+
+<br><img src="https://user-images.githubusercontent.com/7523776/59511999-be89b080-8e85-11e9-9f78-d89a990e66a0.png" alt="Blender output panel" width=500>
 
 To submit multiple batch jobs as a swarm, we can use a script to print the appropriate batch job commands to a .swarm text file and then submit the swarm job to Biowulf with the command:
 ```
